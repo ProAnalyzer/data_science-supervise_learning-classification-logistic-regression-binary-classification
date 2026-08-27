@@ -1,0 +1,2 @@
+# data_science-supervise_learning-classification-logistic-regression-binary-classification
+Logistic regression is a supervised machine learning algorithm used to predict a categorical target variable with two possible outcomes, such as 0 or 1, yes or no, or spam or not spam. It applies a linear equation to input features and passes the result through a sigmoid function to output a probability between 0 and 1
